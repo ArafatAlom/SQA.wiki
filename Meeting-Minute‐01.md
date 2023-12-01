@@ -6,7 +6,7 @@
 ### Attendees :
 1.Arafat Alom (AA)<br>
 2.Ruhul Amin (RA)<br>
-3.M. Rahman Nibir (MRN)<br>
+3.Mukhleshur Rahman Nibir (MRN)<br>
 4.Sayeda Monika (SM)<br>
 5.Mohammad Mizanur Rahman (MMR)<br>
 
