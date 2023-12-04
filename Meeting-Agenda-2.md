@@ -1,7 +1,7 @@
 # Meeting Agenda for Tuition Media Project
 **Date:** 4 December 2023  
 **Time:** 9:30 pm  
-**Location:** Online platform, Zoom.
+**Location:** Online platform, Google-Meet.
 
 ## Information Updates 
 * We are able to use new tools for Documentation 
