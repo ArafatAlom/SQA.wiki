@@ -1,11 +1,11 @@
-###Task Done By:
+### Task Done By:
 
 1.Mukhleshur Rahman(MRN)<br>
 2.Mohammad MIzanur Rahman(MR)<br>
 3.Ruhul Amin(RA)<br>
 4.Syeda Parvin (SA)<br>
 
-###Decision<br>
+### Decision<br>
 **Selecting Programming Language:**
 
 We chose **PHP** as our programming language for Tuition Media Management Project. Here’s the reason why-
@@ -27,9 +27,6 @@ We chose **PHP** as our programming language for Tuition Media Management Projec
 **8. Scalability:**<br>PHP applications can be easily scaled to handle increased traffic and data, ensuring that your tuition media project can grow as needed.
 
 **9. Security Features:**<br>PHP has built-in security features and functions to help protect against common web vulnerabilities when used correctly.
-
-
-
 
 **10. Cost-Effective:**<br>Since PHP is open source, it is cost-effective for development. There are no licensing fees, making it an attractive option for smaller projects or those with budget constraints.
 
