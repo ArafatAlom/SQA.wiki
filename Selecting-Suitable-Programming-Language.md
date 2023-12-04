@@ -1,4 +1,4 @@
-### Task Done By:
+*Task Done By:*
 
 1.Mukhleshur Rahman(MRN)<br>
 2.Mohammad MIzanur Rahman(MR)<br>
@@ -9,6 +9,7 @@
 
 We chose **PHP** as our programming language for Tuition Media Management Project. Here’s the reason why-
 
+### Reason
 **1. Web Development Focus:**<br>PHP is specifically designed for web development, making it well-suited for creating dynamic and interactive websites.<br>
 
 **2. Server-Side Scripting:** <br>PHP is a server-side scripting language, which means it runs on the server and processes the code before sending the output to the client's browser. This can lead to faster loading times and better performance.
