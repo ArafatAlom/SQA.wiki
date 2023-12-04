@@ -9,7 +9,7 @@ Selecting Programming Language:
 
 We chose PHP as our programming language for Tuition Media Management Project. Here’s the reason why-
 
-1. Web Development Focus:  PHP is specifically designed for web development, making it well-suited for creating dynamic and interactive websites.
+**1. Web Development Focus:**PHP is specifically designed for web development, making it well-suited for creating dynamic and interactive websites.
 
 2. Server-Side Scripting: PHP is a server-side scripting language, which means it runs on the server and processes the code before sending the output to the client's browser. This can lead to faster loading times and better performance.
 
