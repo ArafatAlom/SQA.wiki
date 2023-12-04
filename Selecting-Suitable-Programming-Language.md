@@ -17,9 +17,9 @@ We chose PHP as our programming language for Tuition Media Management Project. H
 
 **4. Large Community and Resources:**<br> PHP has a large and robust community with extensive documentation, tutorials, and forums. This can be valuable for troubleshooting issues and learning new techniques.
 
-**5. Integration with Databases:**PHP has excellent support for various databases, making it easy to connect and interact with database systems. This is crucial for a tuition media project where data storage and retrieval are significant aspects.
+**5. Integration with Databases:**<br>PHP has excellent support for various databases, making it easy to connect and interact with database systems. This is crucial for a tuition media project where data storage and retrieval are significant aspects.
 
-**6. Compatibility:**PHP is compatible with various operating systems (Windows, Linux, macOS) and web servers (Apache, Nginx). This flexibility allows you to deploy your application in different environments.
+**6. Compatibility:**<br>PHP is compatible with various operating systems (Windows, Linux, macOS) and web servers (Apache, Nginx). This flexibility allows you to deploy your application in different environments.
 
 **7. Frameworks and Libraries:**<br>PHP has popular frameworks like Laravel, Symfony, and CodeIgniter that provide a structured way to build web applications, saving development time and effort.
 
