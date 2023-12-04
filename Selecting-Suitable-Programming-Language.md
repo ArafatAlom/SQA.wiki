@@ -7,7 +7,7 @@
 
 **Selecting Programming Language:**
 
-We chose PHP as our programming language for Tuition Media Management Project. Here’s the reason why-
+We chose **PHP** as our programming language for Tuition Media Management Project. Here’s the reason why-
 
 **1. Web Development Focus:**<br>PHP is specifically designed for web development, making it well-suited for creating dynamic and interactive websites.<br>
 
