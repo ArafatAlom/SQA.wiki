@@ -18,7 +18,7 @@
 ### Actions
 
 1.We discuss about SRS in discord at channel "Meeting-3"<br>
-2.We add a cart "SRS and Discussion" in Trello.
+2.We add a cart "SRS and Discussion" in Trello.<br>
 3.We share a video about github for further properly learning it.<br>
 
 | **Action** | **Allocated Team Members** |**Deadlines** |
