@@ -33,4 +33,4 @@ We chose **PHP** as our programming language for Tuition Media Management Projec
 **11. Mature Technology:**<br>PHP has been around for a long time, and its maturity is reflected in the stability and reliability of the language.
 
 Remember to tailor these points based on the specific requirements and characteristics of your tuition media project. Your decision might also be influenced by your team's familiarity with PHP or any specific project requirements that PHP addresses effectively.
-**mizan**
+
