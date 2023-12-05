@@ -17,7 +17,7 @@
 * we discuss about use case scenario and SRS and we will distribute srs for each member of our project.
 ### Actions
 
-1.We discuss about SRS in discord at channel "Meeting-3"
+1.We discuss about SRS in discord at channel "Meeting-3"<br>
 2.We add a cart "SRS and Discussion" in Trello.
 3.We share a video about github for further properly learning it.<br>
 
