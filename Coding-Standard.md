@@ -71,5 +71,13 @@ We need a consistent way of dealing with exceptions.
 + Commit messages should describe both what the commit changes and how it does it.
 + ARCHITECTURE FIRST, writing code without thinking of its architecture is useless in the same way as dreaming about your desires without a plan of achieving them.
 
+## 9.For Database Handling
 
+* Database name will be start with Capital letter & will be as like as our project.
+* All the table name will be lowercase & in plural form.
 
+## 10. For Laravel Handling:
+
++ Model name will be same as like as table name(but in singular & starts with Uppercase).
++ There should be controller for every model.
++ Routes should be meaningful.
