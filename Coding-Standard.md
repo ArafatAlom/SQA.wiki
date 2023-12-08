@@ -30,3 +30,13 @@ int teacherAge;},<br>
 } 
 
 ## 2. Standard headers for different modules:
+  
+For better understanding and maintenance of the code, the header of different modules should follow some standard format and information. The header format must contain below things that is being used in various companies:
+
+* Name of the module
+* Date of module creation
+* Author of the module
+* Modification history
+* Synopsis of the module about what the module does
+* Different functions supported in the module along with their input output parameters
+* Global variables accessed or modified by the module
