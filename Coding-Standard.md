@@ -9,7 +9,7 @@
 - Provide global exception handling 
 - Keep this simple and Stupid
 
-1. Naming conventions for local variables, global variables, constants, and functions
+## 1. Naming conventions for local variables, global variables, constants, and functions
 
 Some of the naming conventions are given below:
 
