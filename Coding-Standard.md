@@ -29,3 +29,4 @@ string teacherName;<br>
 int teacherAge;},<br>
 } 
 
+## 2. Standard headers for different modules:
