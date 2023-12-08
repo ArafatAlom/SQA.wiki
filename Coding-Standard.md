@@ -1,5 +1,4 @@
 # Coding Standard for Tuition Media System 
-## Coding Standard Includes :
 ##Coding Standard Includes:
 *Naming conventions for local variables, global variables, constants and functions
 *Standard headers for different modules
@@ -10,15 +9,15 @@
 *Provide global exception handling 
 *Keep this simple and Stupid
 
-##1.Naming conventions for local variables, global variables, constants, and functions
+1.Naming conventions for local variables, global variables, constants, and functions
 
 Some of the naming conventions are given below:
 
-.Meaningful and understandable variable names help anyone to understand the reason for using it.
-.Local variables should be named using camel case lettering starting with a small letter(**e.g.localData) 
+-Meaningful and understandable variable names help anyone to understand the reason for using it.
+*Local variables should be named using camel case lettering starting with a small letter(**e.g.localData**) 
 whereas Global variable names should start with a capital letter(**e.g. GlobalData**).
 Constant names should be formed using capital letters only(**e.g. CONSDATA**)
-.It is better to avoid the use of digits in variable names.
++It is better to avoid the use of digits in variable names.
 .The names of the functions should be written in camel case starting with small letters.
 .The names of the function must describe the reason of using the function clearly and briefly.
 **Example:
