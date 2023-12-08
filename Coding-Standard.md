@@ -4,10 +4,10 @@
 - Standard headers for different modules
 - Single Responsibility Principle
 - Small Methods
-* Duplication
-* Variables/Methods Declaration
-* Provide global exception handling 
-* Keep this simple and Stupid
+- Duplication
+- Variables/Methods Declaration
+- Provide global exception handling 
+- Keep this simple and Stupid
 
 1. Naming conventions for local variables, global variables, constants, and functions
 
