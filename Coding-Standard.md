@@ -21,7 +21,7 @@ Constant names should be formed using capital letters only(**e.g. CONSDATA**)
 * The names of the functions should be written in camel case starting with small letters.
 * The names of the function must describe the reason of using the function clearly and briefly.
 > **Example:**
-string StudentInformation;
+string StudentInformation;<br>
 static final double SALARY=4500;
 public class Main {
 public static void main(String[] args) {
