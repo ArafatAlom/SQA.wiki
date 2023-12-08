@@ -13,14 +13,14 @@
 
 Some of the naming conventions are given below:
 
--Meaningful and understandable variable names help anyone to understand the reason for using it.
-*Local variables should be named using camel case lettering starting with a small letter(**e.g.localData**) 
+* Meaningful and understandable variable names help anyone to understand the reason for using it.
+* Local variables should be named using camel case lettering starting with a small letter(**e.g.localData**) 
 whereas Global variable names should start with a capital letter(**e.g. GlobalData**).
 Constant names should be formed using capital letters only(**e.g. CONSDATA**)
-+It is better to avoid the use of digits in variable names.
-.The names of the functions should be written in camel case starting with small letters.
-.The names of the function must describe the reason of using the function clearly and briefly.
-**Example:
+* It is better to avoid the use of digits in variable names.
++ The names of the functions should be written in camel case starting with small letters.
++ The names of the function must describe the reason of using the function clearly and briefly.
+**Example:**
 string StudentInformation;
 static final double SALARY=4500;
 public class Main {
