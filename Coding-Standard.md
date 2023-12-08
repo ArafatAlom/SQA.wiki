@@ -19,7 +19,7 @@ whereas Global variable names should start with a capital letter(**e.g. GlobalDa
 Constant names should be formed using capital letters only(**e.g. CONSDATA**)
 * It is better to avoid the use of digits in variable names.
 * The names of the functions should be written in camel case starting with small letters.
-* The names of the function must describe the reason of using the function clearly and briefly.
+* The names of the function must describe the reason of using the function clearly and briefly.<br>
  **Example:**<br>
 >string StudentInformation;<br>
 static final double SALARY=4500;<br>
