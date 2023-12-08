@@ -40,3 +40,36 @@ For better understanding and maintenance of the code, the header of different mo
 * Synopsis of the module about what the module does
 * Different functions supported in the module along with their input output parameters
 * Global variables accessed or modified by the module
+
+## 3.Single Responsibility Principle:
+
+ One method should be responsible only for one action, it should do it well and do it only. Reduce coupling, if our method does two or three different things at a time then we should consider splitting the functionality.
+
+## 4.Small Methods:
+
+There is not a standard pattern for method length among the developers. Someone can say 5, in some cases even 20 lines of code is okay. Just try to make methods as small as possible.
+
+## 5.Duplication:
+
+Avoid code duplication. If we cannot reuse a method in other places then probably this method is bad and we should consider a better way to write this method. Use Abstraction to abstract common things in one place.
+
+## 6.Variables/Methods Declaration:
+
++ Encapsulate the code you feel might changed in future.
++ Make variable and methods private by default and increasing access step by step like from a private to protected and not public.
++ Classes, methods or functions should be Open for extension and Closed for modification(Open Closed Design Principle).
+
+## 7. Provide global exception handling:
+
+We need a consistent way of dealing with exceptions.
+
+## 8. Keep it simple and Stupid:
+
++ Don’t write complex code.
++ Don’t write code when you are tired or in a bad mood.
++ Optimization vs Readability, always write code that simple to read and which will be understandable for developers. Because time and resources that will be spent on hard readable code will be much higher than what you get from optimization.
++ Commit messages should describe both what the commit changes and how it does it.
++ ARCHITECTURE FIRST, writing code without thinking of its architecture is useless in the same way as dreaming about your desires without a plan of achieving them.
+
+
+
