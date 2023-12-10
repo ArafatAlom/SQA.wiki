@@ -20,7 +20,7 @@ There are different documentation tools for different programming languages such
 * It can be applied to GiHub/GitLab/Bitbucket .
 
 ## Disadvantages of doxygen:
-* It’s difficult to setup but extremely usefull if the setup is successful.
+* It’s difficult to setup but extremely useful if the setup is successful.
 * The HTML is not organized as well by default as JavaDoc’s.
 * Inline classes and static members may need special flags to be included in documentation, and if user wants to generate a PDF he/she may has to deal with hassles of their distribution of Linux not having the needed pdflatex command (e.g. Ubuntu/Mint have had problems recently) so if he/she just apt-get install it and run , may get a screen full of errors even with a simple program.
 * When installing the API, Doxygen setup is very difficult.
