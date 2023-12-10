@@ -63,7 +63,7 @@ Avoid code duplication. If we cannot reuse a method in other places then probabl
 
 We need a consistent way of dealing with exceptions.
 
-## 8. Keep it simple and Stupid:
+## 8. Keep it simple and Easy:
 
 + Don’t write complex code.
 + Don’t write code when you are tired or in a bad mood.
