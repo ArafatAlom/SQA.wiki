@@ -7,7 +7,7 @@
 - Duplication
 - Variables/Methods Declaration
 - Provide global exception handling 
-- Keep this simple and Stupid
+- Keep this simple and easy
 
 ## 1. Naming conventions for local variables, global variables, constants, and functions
 
