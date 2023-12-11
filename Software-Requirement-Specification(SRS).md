@@ -110,10 +110,10 @@ An user will be use this application for finding tutor and tuition. Though this
  **`2.3.1 Server Side `**<br>
 
 * Operating System: Linux/Windows
-* Platform: : Java
+* Platform: : PHP
 * Front-End: Html,CSS,JS
-* Back-End: Java
-* Framework: Java Swing
+* Back-End: PHP
+* Framework: Laravel
 * Database: SQL+ database <br>
 
 **`2.3.2 User Side`** <br>
