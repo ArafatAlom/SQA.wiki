@@ -23,4 +23,4 @@
 
 | **Action** | **Allocated Team Members** |**Deadlines** |
 | ------------- | ------------- | ------------- |
-| Action-1  | AA,MN,MR,SM,RA |08/12/2023  |
+| Action-1  | AA,MN,MRN,SM,RA |08/12/2023  |
