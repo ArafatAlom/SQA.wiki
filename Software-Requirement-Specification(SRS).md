@@ -57,7 +57,7 @@ Intended audience is defined as the group of people for which a service or prod
 ### 1.3 Intended Use
 This project is used for finding tutor as well as tuitions:
 * Users must be able to use search engine properly
-* Teacher have to update their prole properly
+* Teacher have to update their role properly
 * Student must be given correct requirement information for their desired teacher
 * Project managers can change document as per need for this project
 
