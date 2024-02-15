@@ -24,11 +24,11 @@ There are five types of features will use in sprint 1.<br>
 ### Allocation of the Features:
 | __Features__                     | __Appointed Team Members__ | __Deadlines__        | __Progress__   |
 |----------------------------------|----------------------------|----------------------|----------------
-| Create Account                   | MR                         | 16 January, 2022     |      10%       |
-| Course                           | MMR                        | 16 January, 2022     |      20%       |
-| Log In authentication            | RA                         | 16 January, 2022     |      10%       |
-| Payment form design              | SP                         | 16 January, 2022     |      10%       |
-| Contact                          | AA                         | 16 January, 2022     |      20%       |
+| Create Account                   | MR                         | 16 February, 2024     |      10%       |
+| Course                           | MMR                        | 16 February, 2024     |      20%       |
+| Log In authentication            | RA                         | 16 February, 2024     |      10%       |
+| Payment form design              | SP                         | 16 February, 2024     |      10%       |
+| Contact                          | AA                         | 16 February, 2024     |      20%       |
 
 ### Problem Occurs:
 
