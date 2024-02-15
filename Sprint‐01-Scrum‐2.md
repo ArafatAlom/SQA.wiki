@@ -28,7 +28,7 @@ There are five types of features will be used in sprint 1.<br>
 | Create Account                   | MR                         | 16 January, 2024     |      70%       |
 | Courses   | MMR                  | 16 January, 2022           |      75%       |
 | Log In Authetication             | RA                         | 16 January, 2024     |      65%       |
-| Payment form design              | SP                         | 16 January, 2024     |      80%       |
+| Payment form design              | SP                         | 16 January, 2024     |      70%       |
 | Contact                          | AA                         | 16 January, 2024     |      75%       |
 
 
