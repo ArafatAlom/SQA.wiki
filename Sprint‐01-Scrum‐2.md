@@ -41,7 +41,7 @@ Our team member _**Mohammad Mizanur Rahman**_ faced some issues when he tried to
 3. git pull<br>
 after that, you can see the all branches by<br>
 4. git branch -a<br>
-5.git checkout <branch name><br>
+5. git checkout branch name <br>
 6. run git status command<br>
 7. git add .<br>
 8. then run the git commit command<br>
