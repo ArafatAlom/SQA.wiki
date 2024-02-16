@@ -10,7 +10,7 @@ Success:
 Failure:
 •	User encounters issues during registration, authentication, or login.
 
-# # User Story: Login
+ User Story: Login
 
 As a user, I want to log in to the TUITION Media platform so that I can access personalized features and information.
 Acceptance Criteria:
