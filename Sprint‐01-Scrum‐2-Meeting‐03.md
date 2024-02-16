@@ -2,7 +2,7 @@
 Date : 16 January 2024     
 Time : 3:30 p.m     
 ## Objective:
-In this meeting, we discuss which features are used during sprint 1 and select features for every member which are needed for our Tuition Media project. After the meeting some decisions are taken. They are given below-
+This is our last meeting for sprint-1 and in this meeting, we discuss which features are used during sprint 1 and select features for every member which are needed for our Tuition Media project. After the meeting some decisions are taken. They are given below-
 ### Team Members
 1.	Mukhleshur Rahman(MR)
 2.	Ruhul Amin(RA)
@@ -22,7 +22,7 @@ There are five types of features will be used in sprint 1.<br>
 | __Features__                     | __Appointed Team Members__ | __Deadlines__        | __Progress__   |
 |----------------------------------|----------------------------|----------------------|----------------
 | Create Account                   | MR                         | 16 January, 2024     |      80%       |
-| Courses   | MMR                  | 16 January, 2022           |      75%       |
+| Courses   | MMR                  | 16 January, 2024          |      75%       |
 | Log In Authetication             | RA                         | 16 January, 2024     |      85%       |
 | Payment form design              | SP                         | 16 January, 2024     |      80%       |
 | Contact                          | AA                         | 16 January, 2024     |      85%       |
@@ -30,15 +30,10 @@ There are five types of features will be used in sprint 1.<br>
 
 ### Problem Occurs:
 
-Our team member _**MD. Ruhul Amin**_ faced same issues described in the previous meeting when he tried to push a folder into our git repository. For this, he also finds a solution. The steps he describes to us:<br>
+Our team member _**MD. Ruhul Amin**_ faced same issues in times of working laravel framework using PHP. For this, he also finds a solution. The steps he describes to us:<br>
 
-1. git init <br>
-2. git remote add origin <git repo link><br>
-3. git pull<br>
-after that, you can see the all branches by<br>
-4. git branch -a<br>
-5. git checkout branch name <br>
-6. run git status command<br>
-7. git add .<br>
-8. then run the git commit command<br>
-9. git push<br>
+1. Download composer and install set up
+2. Install laravel using command prompt
+3. Create tution project 
+4. Merge all the PHP individual task in the resources 
+5. Install the basic dependencies in VS Code.
