@@ -34,6 +34,6 @@ Our team member _**MD. Ruhul Amin**_ faced same issues in times of working larav
 
 1. Download composer and install set up
 2. Install laravel using command prompt
-3. Create tution project 
+3. Create a project named tution-media
 4. Merge all the PHP individual task in the resources 
 5. Install the basic dependencies in VS Code.
