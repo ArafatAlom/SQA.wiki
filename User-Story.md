@@ -1,4 +1,4 @@
-## User Story: Create Account
+## User Story 1: Create Account
 
 As a user, I want to register on the TUITION Media platform so that I can access educational services and connect with tutors.
 ### Acceptance Criteria:
@@ -10,7 +10,7 @@ As a user, I want to register on the TUITION Media platform so that I can access
 ### Failure:
 •	User encounters issues during registration, authentication, or login.
 
-## User Story: Login
+## User Story 2: Login
 
 As a user, I want to log in to the TUITION Media platform so that I can access personalized features and information.
 Acceptance Criteria:
@@ -22,7 +22,7 @@ Failure:
 •	User encounters issues during login.
 •	Displays message: incorrect password/ incorrect username/ email address in wrong format
 
-# # User Story: Login Authentication
+## User Story 3: Login Authentication
 
 As a user, I want a secure authentication process for login so that my account remains safe.
 Acceptance Criteria:
@@ -32,7 +32,7 @@ Success:
 Failure:
 •	Authentication fails, causing login issues.
 
-# # User Story: Forgot Password
+## User Story 4: Forgot Password
 
 As a user, I want the option to reset my password if forgotten so that I can regain access to my account.
 Acceptance Criteria:
@@ -44,7 +44,7 @@ Users regain access to their account after successfully resetting the password.
 Failure:
 Issues occur during the password reset process.
 
-# # User Story: Courses
+## User Story 5: Courses
 
 As a user, I want to search for courses and tutors so that I can find suitable educational support.
 Acceptance Criteria:
@@ -56,7 +56,7 @@ Success:
 Failure:
 •	Search criteria do not produce relevant results.
 
-# # User Story: Make Profile
+## User Story 6: Make Profile
 
 As a user, I want to create and manage my profile so that tutors can understand my educational needs.
 Acceptance Criteria:
@@ -67,7 +67,7 @@ Success:
 Failure:
 •	Issues occur while creating or editing the profile.
 
-# # User Story: Contact
+## User Story 7: Contact
 
 As a Student/Guardian, I want to contact tutors or TUITION Media support so that I can get assistance when needed.
 Acceptance Criteria:
@@ -77,7 +77,7 @@ Success:
 Failure:
 Contact options are not available or do not work.
 
-# # User Story: Searching
+## User Story 8: Searching
 
 As a Student/Guardian, I want to efficiently search for tutors based on various criteria so that I can find the most suitable match.
 Acceptance Criteria:
@@ -87,7 +87,7 @@ Success:
 Failure:
 •	The search function fails to produce accurate results.
 
-# # User Story: Make Request for Teacher
+## User Story 9: Make Request for Teacher
 
 As a Student/Guardian, I want to send a request to hire a tutor so that I can connect with a tutor for educational support.
 Acceptance Criteria:
@@ -98,7 +98,7 @@ Success:
 Failure:
 •	Requests are not successfully sent or received.
 
-# # User Story: Payment
+## User Story 10: Payment
 
 As a user, I want to discuss and finalize payment details with the tutor so that I can arrange for educational services.
 Acceptance Criteria:
