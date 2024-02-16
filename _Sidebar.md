@@ -1,4 +1,4 @@
-# Sprint-01 Scrum-2 Meeting-02
+# Sprint-01 Scrum-2 Meeting-03
 Date : 16 January 2024     
 Time : 3:30 p.m     
 ## Objective:
