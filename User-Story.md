@@ -1,4 +1,4 @@
-# # User Story: Create Account
+# User Story: Create Account
 
 As a user, I want to register on the TUITION Media platform so that I can access educational services and connect with tutors.
 Acceptance Criteria:
