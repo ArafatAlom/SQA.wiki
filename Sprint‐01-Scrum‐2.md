@@ -25,11 +25,11 @@ There are five types of features will be used in sprint 1.<br>
 ### Update About The Features:
 | __Features__                     | __Appointed Team Members__ | __Deadlines__        | __Progress__   |
 |----------------------------------|----------------------------|----------------------|----------------
-| Create Account                   | MR                         | 15 February, 2024     |      70%       |
-| Courses   | MMR                  | 15 February, 2024           |      75%       |
-| Log In Authetication             | RA                         | 15 February, 2024     |      65%       |
-| Payment form design              | SP                         | 15 February, 2024     |      70%       |
-| Contact                          | AA                         | 15 February, 2024     |      75%       |
+| Create Account                   | MR                         | 16 February, 2024     |      70%       |
+| Courses   | MMR                  | 16 February, 2024           |      75%       |
+| Log In Authetication             | RA                         | 16 February, 2024     |      65%       |
+| Payment form design              | SP                         | 16 February, 2024     |      70%       |
+| Contact                          | AA                         | 16 February, 2024     |      75%       |
 
 
 ### Problem Occurs:
