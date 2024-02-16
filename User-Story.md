@@ -1,16 +1,16 @@
-# User Story: Create Account
+## User Story: Create Account
 
 As a user, I want to register on the TUITION Media platform so that I can access educational services and connect with tutors.
-Acceptance Criteria:
+### Acceptance Criteria:
 •	User provides Name, Location, Email, Contact Number during registration.
 •	The system sends an email or text message for authentication.
 •	Successful authentication enables the user to log in.
-Success:
+### Success:
 •	User successfully registers, receives authentication, and logs in.
-Failure:
+### Failure:
 •	User encounters issues during registration, authentication, or login.
 
- User Story: Login
+## User Story: Login
 
 As a user, I want to log in to the TUITION Media platform so that I can access personalized features and information.
 Acceptance Criteria:
