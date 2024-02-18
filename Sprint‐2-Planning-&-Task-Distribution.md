@@ -13,10 +13,10 @@ We distribute the task of our project between our members. <br>
 5.	Sayeda Parvin (SP)
 
 ### Features:
-There are five types of features will use in sprint 1.<br>
+There are five types of features will use in sprint 2.<br>
 1. Index
 2. Request
-3. Teacher Profile
+3. Teacher 
 4. Profile
 5. Privacy
 
