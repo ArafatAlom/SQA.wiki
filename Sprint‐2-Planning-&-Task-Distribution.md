@@ -26,7 +26,7 @@ There are five types of features will use in sprint 2.<br>
 |----------------------------------|----------------------------|----------------------|----------------
 | Index                            | MR                         | 22 February, 2024     |      0%       |
 | Request                          | MMR                        | 22 February, 2024     |      0%       |
-| Teacher Profile                  | RA                         | 22 February, 2024     |      0%       |
+| Teacher                          | RA                         | 22 February, 2024     |      0%       |
 | Profile                          | SP                         | 22 February, 2024     |      0%       |
 | Privacy                          | AA                         | 22 February, 2024     |      0%       |
 
