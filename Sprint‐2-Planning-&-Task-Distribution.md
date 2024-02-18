@@ -14,11 +14,11 @@ We distribute the task of our project between our members. <br>
 
 ### Features:
 There are five types of features will use in sprint 1.<br>
-1. Create Account
-2. Create Account Backend
-3. Log In authentication
-4. Contact
-5. Payment form design
+1. Index
+2. Request
+3. Teacher Profile
+4. Profile
+5. Privacy
 
 
 ### Allocation of the Features:
@@ -27,7 +27,7 @@ There are five types of features will use in sprint 1.<br>
 | Index                            | MR                         | 22 February, 2024     |      0%       |
 | Request                          | MMR                        | 22 February, 2024     |      0%       |
 | Teacher Profile                  | RA                         | 22 February, 2024     |      0%       |
-| Payment form design              | SP                         | 22 February, 2024     |      0%       |
+| Profile                          | SP                         | 22 February, 2024     |      0%       |
 | Privacy                          | AA                         | 22 February, 2024     |      0%       |
 
 
