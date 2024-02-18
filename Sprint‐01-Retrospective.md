@@ -1,0 +1,17 @@
+## Project Name: Tuition Media System
+Sprint Duration: 11-02-2024 to 16-02-2024
+### What went well:
+We’ve used trello,discord, Git & Wiki effectively
+We have followed our coding standard MVC(Model,View and Controller).
+Get updated about progress
+Among the features register account,contact, log in Authentication, courses, payment went well
+Meeting Minutes & github wiki are handled very well
+### What went poorly:
+Discord was not used effectively
+Had some difficulties on showing MVC folders
+Unit testing wasn’t done 
+Couldn’t use documentation tools
+Didn’t write scrum meetings report effectively
+### WHAT NEW IDEAS DO WE HAVE?
+We can use proper documentation tools like doxygen etc
+Can use Discord more efficiently
