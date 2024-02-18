@@ -11,6 +11,7 @@ Sprint Duration: 11-02-2024 to 16-02-2024
 * Unit testing wasn’t done.
 * Didn’t use documentation tools.
 * Didn’t write scrum meetings report efficiently.
+* Showing coding standard format  in our code, we face the problem
 ### WHAT new ideas do we have?
 * We can use proper documentation tools like doxygen etc
 * Can use Discord more efficiently
