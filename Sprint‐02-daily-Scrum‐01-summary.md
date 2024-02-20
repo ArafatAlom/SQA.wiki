@@ -7,23 +7,22 @@ Attendees: Mukhleshur Rahman (MR), Ruhul Amin (RA), Mohmamad Mizanur Rahman (MMR
 Meeting Length: 20 minutes
 
 ## Daily Task Progress:
-Mukhleshur Rahman (MR):
+1. Mukhleshur Rahman (MR):
+* Worked on studying the materials and adding project functionalities.
+* No problems encountered till now.
 
-Worked on studying the materials and adding project functionalities.
-No problems encountered till now.
-Ruhul Amin (RA):
+2. Ruhul Amin (RA):
+* Added some functionalities.
+* No problems encountered till now.
 
-Added some functionalities.
-No problems encountered till now.
-Mohmamad Mizanur Rahman (MMR)
+3. Mohmamad Mizanur Rahman (MMR)
+* Working on functionalities.
+* No problems encountered till now.
 
-Working on functionalities.
-No problems encountered till now.
-Arafat Alom (AA):
+4. Arafat Alom (AA):
+* Working on functionalities.
+* No problems encountered till now.
 
-Working on functionalities.
-No problems encountered till now.
-Sayeda Parvin (SP):
-
-Working on study materials and the assigned functions.
-No problems reported so far in the development process.
+5. Sayeda Parvin (SP):
+* Working on study materials and the assigned functions.
+* No problems reported so far in the development process.
