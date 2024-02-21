@@ -2,7 +2,7 @@ Date/Location: 20th February 2024, Online
 
 Frequency: Daily
 
-Attendees: Mukhleshur Rahman (MR), Ruhul Amin (RA), Mohmamad Mizanur Rahman (MMR), Arafat Alom (AA), and Sayeda Parvin (SP).
+Attendees: Mukhleshur Rahman (MR), Ruhul Amin (RA), Mohammad Mizanur Rahman (MMR), Arafat Alom (AA), and Sayeda Parvin (SP).
 
 Meeting Length: 20 minutes
 
