@@ -4,4 +4,4 @@
 ### Information Updates
 * Discuss about everyone's individual problem and our work progress
 
-*Try to solve the problem by the participation from everyone
+* Try to solve the problem by the participation from everyone
