@@ -1,1 +1,1 @@
-Welcome to the SQA wiki!
+Welcome to the Online Tuition Media Project wiki!
