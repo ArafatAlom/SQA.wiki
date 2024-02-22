@@ -33,6 +33,6 @@
 * He has the same problem issue for doxygen tool.
 * He is working on continuous integration testing and also try to find the actual solution for the problem.
 ### 5. Sayeda Parvin (SP):
-* His MVC pattern for particular feature almost done.
-* He faced some error problem in terms of unit testing.
-* He is working on TDD and unit testing  and also try to find the actual solution for the problem.
+* the MVC pattern for particular feature almost done.
+* I faced some error problem in terms of unit testing.
+* I am working on TDD and unit testing  and also try to find the actual solution for the problem.
