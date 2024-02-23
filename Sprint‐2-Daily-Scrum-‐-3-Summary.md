@@ -1,4 +1,4 @@
-## Date/Location: 23th February 2024, Online google meet.
+## Date/Platform: 23th February 2024, Online google meet.
 
 ## Frequency: Daily
 
