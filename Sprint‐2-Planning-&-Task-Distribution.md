@@ -14,7 +14,7 @@ We distribute the task of our project between our members. <br>
 
 ### Features:
 There are five types of features will use in sprint 2.<br>
-1. Index
+1. Index, Messaging
 2. Request
 3. Teacher 
 4. Profile
@@ -24,7 +24,7 @@ There are five types of features will use in sprint 2.<br>
 ### Allocation of the Features:
 | __Features__                     | __Appointed Team Members__ | __Deadlines__        | __Progress__   |
 |----------------------------------|----------------------------|----------------------|----------------
-| Index                            | MR                         | 22 February, 2024     |      0%       |
+| Index,Messaging                  | MR                         | 22 February, 2024     |      0%       |
 | Request                          | MMR                        | 22 February, 2024     |      0%       |
 | Teacher                          | RA                         | 22 February, 2024     |      0%       |
 | Profile                          | SP                         | 22 February, 2024     |      0%       |
