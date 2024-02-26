@@ -1,5 +1,12 @@
-## Project Name: Tuition Media System
-Sprint Duration: 11-02-2024 to 16-02-2024
+## Project Name: Online Tuition Media System
+Sprint Duration: 18-02-2024 to 26-02-2024
+
+## Attendees: 
+1.Mukhleshur Rahman (MR).   
+2.Ruhul Amin (RA).    
+3.Mohammad Mizanur Rahman (MMR).   
+4.Arafat Alom (AA).   
+5.Sayeda Parvin (SP).  
 
 ### What went well:
 * We’ve used Trello, Discord, Github & Wiki effectively
