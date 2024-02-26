@@ -31,17 +31,15 @@ Tests are written in PHP using PHPUnit syntax. Laravel provides convenient metho
 
 **Example test case for a Laravel controller:**
 
-use Tests\TestCase;
-class UserControllerTest extends TestCase
-{
-    public function testIndex()
-    {
-        $response = $this->get('/users');
-        $response->assertStatus(200);
-    }
-
-    // Additional test cases for UserController
-}
+//use Tests\TestCase;
+//class UserControllerTest extends TestCase
+//{
+    //public function testIndex()
+    //{
+        //$response = $this->get('/users');
+       //$response->assertStatus(200);
+    //}
+//}
 
 ### Running Tests
 To execute the unit tests, run the following command in the terminal within the Laravel project directory:
