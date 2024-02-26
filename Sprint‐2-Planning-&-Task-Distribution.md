@@ -14,7 +14,7 @@ We distribute the task of our project between our members. <br>
 
 ### Features:
 There are five types of features will use in sprint 2.<br>
-1. Index, Messaging
+1. Messaging
 2. Request
 3. Teacher 
 4. Profile
