@@ -10,3 +10,9 @@ In this meeting, we have discussed what are we doing, we problems have we faced 
 Previous Day work: Try to generate the message function for our project.<br>
 Problem Faced : Can't sending image through message. Problem facing generating documentation through doxygen.<br>
  Next Day Target : Try to solve the problem and complete the task.<br> 
+
+### Sayeda Parvin
+ Work Progress: 75%<br>
+Previous Day work: Tried to generate Test Driven Development for our project.<br>
+Problem Faced : No problem faced so far.<br>
+ Next Day Target : Trying to do Continuous Integration testing.<br>
